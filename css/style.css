@@ -392,3 +392,22 @@ white-space:pre-line;
 .contact-card p {
     margin-bottom: 15px;
 }
+/* Contact Page */
+
+.contact-section {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+}
+
+.contact-card {
+    margin-top: 30px;
+    background: #161b22;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.contact-card p {
+    margin-bottom: 15px;
+}
